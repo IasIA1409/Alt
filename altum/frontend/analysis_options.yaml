@@ -1,0 +1,27 @@
+# File: /altum/altum/frontend/analysis_options.yaml
+
+analyzer:
+  enable-experiment:
+    - non-nullable
+  errors:
+    unused_import: warning
+    dead_code: warning
+    missing_return: error
+    unnecessary_getters_setters: warning
+
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
+    - prefer_final_fields
+    - unnecessary_new
+    - always_specify_types
+    - prefer_single_quotes
+    - type_annotate_public_apis
+    - public_member_api_docs
+
+dart:
+  include:
+    - lib/**
+  exclude:
+    - test/**

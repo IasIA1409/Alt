@@ -1,0 +1,29 @@
+alert:
+  - name: High CPU Usage
+    description: Alert when CPU usage exceeds 80%
+    threshold: 80
+    duration: 5m
+    severity: critical
+
+  - name: Memory Leak
+    description: Alert when memory usage exceeds 75%
+    threshold: 75
+    duration: 10m
+    severity: warning
+
+  - name: Disk Space Low
+    description: Alert when disk space is below 10%
+    threshold: 10
+    duration: 1h
+    severity: critical
+
+  - name: Unresponsive Service
+    description: Alert when a service is unresponsive for more than 2 minutes
+    duration: 2m
+    severity: critical
+
+  - name: High Latency
+    description: Alert when response time exceeds 200ms
+    threshold: 200
+    duration: 5m
+    severity: warning

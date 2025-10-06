@@ -1,0 +1,18 @@
+{
+  "dart.lineLength": 120,
+  "editor.formatOnSave": true,
+  "editor.codeLens": {
+    "references": true
+  },
+  "dart.flutterSdkPath": "path/to/flutter/sdk",
+  "dart.enableSdkFormatter": true,
+  "dart.showTodos": true,
+  "files.exclude": {
+    "**/.git": true,
+    "**/.dart_tool": true,
+    "**/build": true
+  },
+  "editor.rulers": [120],
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true
+}
